@@ -1,0 +1,168 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Nika\\source\\repos\\OnlainApiLernTeamwork\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E8B9C4-6D96-4515-86D3-AF0F2B5C1807}|OnlainApiLernTeamwork\\OnlainApiLernTeamwork.csproj|c:\\users\\nika\\source\\repos\\onlainapilernteamwork\\onlainapilernteamwork\\repository\\studentsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E8B9C4-6D96-4515-86D3-AF0F2B5C1807}|OnlainApiLernTeamwork\\OnlainApiLernTeamwork.csproj|solutionrelative:onlainapilernteamwork\\repository\\studentsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E8B9C4-6D96-4515-86D3-AF0F2B5C1807}|OnlainApiLernTeamwork\\OnlainApiLernTeamwork.csproj|c:\\users\\nika\\source\\repos\\onlainapilernteamwork\\onlainapilernteamwork\\entity\\instructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E8B9C4-6D96-4515-86D3-AF0F2B5C1807}|OnlainApiLernTeamwork\\OnlainApiLernTeamwork.csproj|solutionrelative:onlainapilernteamwork\\entity\\instructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E8B9C4-6D96-4515-86D3-AF0F2B5C1807}|OnlainApiLernTeamwork\\OnlainApiLernTeamwork.csproj|c:\\users\\nika\\source\\repos\\onlainapilernteamwork\\onlainapilernteamwork\\entity\\students.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E8B9C4-6D96-4515-86D3-AF0F2B5C1807}|OnlainApiLernTeamwork\\OnlainApiLernTeamwork.csproj|solutionrelative:onlainapilernteamwork\\entity\\students.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E8B9C4-6D96-4515-86D3-AF0F2B5C1807}|OnlainApiLernTeamwork\\OnlainApiLernTeamwork.csproj|c:\\users\\nika\\source\\repos\\onlainapilernteamwork\\onlainapilernteamwork\\irepository\\iinstructors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E8B9C4-6D96-4515-86D3-AF0F2B5C1807}|OnlainApiLernTeamwork\\OnlainApiLernTeamwork.csproj|solutionrelative:onlainapilernteamwork\\irepository\\iinstructors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E8B9C4-6D96-4515-86D3-AF0F2B5C1807}|OnlainApiLernTeamwork\\OnlainApiLernTeamwork.csproj|c:\\users\\nika\\source\\repos\\onlainapilernteamwork\\onlainapilernteamwork\\irepository\\istudents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E8B9C4-6D96-4515-86D3-AF0F2B5C1807}|OnlainApiLernTeamwork\\OnlainApiLernTeamwork.csproj|solutionrelative:onlainapilernteamwork\\irepository\\istudents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E8B9C4-6D96-4515-86D3-AF0F2B5C1807}|OnlainApiLernTeamwork\\OnlainApiLernTeamwork.csproj|c:\\users\\nika\\source\\repos\\onlainapilernteamwork\\onlainapilernteamwork\\repository\\instructoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E8B9C4-6D96-4515-86D3-AF0F2B5C1807}|OnlainApiLernTeamwork\\OnlainApiLernTeamwork.csproj|solutionrelative:onlainapilernteamwork\\repository\\instructoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E8B9C4-6D96-4515-86D3-AF0F2B5C1807}|OnlainApiLernTeamwork\\OnlainApiLernTeamwork.csproj|c:\\users\\nika\\source\\repos\\onlainapilernteamwork\\onlainapilernteamwork\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E4E8B9C4-6D96-4515-86D3-AF0F2B5C1807}|OnlainApiLernTeamwork\\OnlainApiLernTeamwork.csproj|solutionrelative:onlainapilernteamwork\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E8B9C4-6D96-4515-86D3-AF0F2B5C1807}|OnlainApiLernTeamwork\\OnlainApiLernTeamwork.csproj|c:\\users\\nika\\source\\repos\\onlainapilernteamwork\\onlainapilernteamwork\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E8B9C4-6D96-4515-86D3-AF0F2B5C1807}|OnlainApiLernTeamwork\\OnlainApiLernTeamwork.csproj|solutionrelative:onlainapilernteamwork\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InstructoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Nika\\source\\repos\\OnlainApiLernTeamwork\\OnlainApiLernTeamwork\\Repository\\InstructoryRepository.cs",
+              "RelativeDocumentMoniker": "OnlainApiLernTeamwork\\Repository\\InstructoryRepository.cs",
+              "ToolTip": "C:\\Users\\Nika\\source\\repos\\OnlainApiLernTeamwork\\OnlainApiLernTeamwork\\Repository\\InstructoryRepository.cs",
+              "RelativeToolTip": "OnlainApiLernTeamwork\\Repository\\InstructoryRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T18:17:59.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Nika\\source\\repos\\OnlainApiLernTeamwork\\OnlainApiLernTeamwork\\Repository\\StudentsRepository.cs",
+              "RelativeDocumentMoniker": "OnlainApiLernTeamwork\\Repository\\StudentsRepository.cs",
+              "ToolTip": "C:\\Users\\Nika\\source\\repos\\OnlainApiLernTeamwork\\OnlainApiLernTeamwork\\Repository\\StudentsRepository.cs",
+              "RelativeToolTip": "OnlainApiLernTeamwork\\Repository\\StudentsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T17:48:25.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IInstructors.cs",
+              "DocumentMoniker": "C:\\Users\\Nika\\source\\repos\\OnlainApiLernTeamwork\\OnlainApiLernTeamwork\\IRepository\\IInstructors.cs",
+              "RelativeDocumentMoniker": "OnlainApiLernTeamwork\\IRepository\\IInstructors.cs",
+              "ToolTip": "C:\\Users\\Nika\\source\\repos\\OnlainApiLernTeamwork\\OnlainApiLernTeamwork\\IRepository\\IInstructors.cs",
+              "RelativeToolTip": "OnlainApiLernTeamwork\\IRepository\\IInstructors.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T17:47:11.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IStudents.cs",
+              "DocumentMoniker": "C:\\Users\\Nika\\source\\repos\\OnlainApiLernTeamwork\\OnlainApiLernTeamwork\\IRepository\\IStudents.cs",
+              "RelativeDocumentMoniker": "OnlainApiLernTeamwork\\IRepository\\IStudents.cs",
+              "ToolTip": "C:\\Users\\Nika\\source\\repos\\OnlainApiLernTeamwork\\OnlainApiLernTeamwork\\IRepository\\IStudents.cs",
+              "RelativeToolTip": "OnlainApiLernTeamwork\\IRepository\\IStudents.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T17:43:18.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Nika\\source\\repos\\OnlainApiLernTeamwork\\OnlainApiLernTeamwork\\appsettings.json",
+              "RelativeDocumentMoniker": "OnlainApiLernTeamwork\\appsettings.json",
+              "ToolTip": "C:\\Users\\Nika\\source\\repos\\OnlainApiLernTeamwork\\OnlainApiLernTeamwork\\appsettings.json",
+              "RelativeToolTip": "OnlainApiLernTeamwork\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAADrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-05T17:16:01.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Instructor.cs",
+              "DocumentMoniker": "C:\\Users\\Nika\\source\\repos\\OnlainApiLernTeamwork\\OnlainApiLernTeamwork\\Entity\\Instructor.cs",
+              "RelativeDocumentMoniker": "OnlainApiLernTeamwork\\Entity\\Instructor.cs",
+              "ToolTip": "C:\\Users\\Nika\\source\\repos\\OnlainApiLernTeamwork\\OnlainApiLernTeamwork\\Entity\\Instructor.cs",
+              "RelativeToolTip": "OnlainApiLernTeamwork\\Entity\\Instructor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T17:14:12.886Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Students.cs",
+              "DocumentMoniker": "C:\\Users\\Nika\\source\\repos\\OnlainApiLernTeamwork\\OnlainApiLernTeamwork\\Entity\\Students.cs",
+              "RelativeDocumentMoniker": "OnlainApiLernTeamwork\\Entity\\Students.cs",
+              "ToolTip": "C:\\Users\\Nika\\source\\repos\\OnlainApiLernTeamwork\\OnlainApiLernTeamwork\\Entity\\Students.cs",
+              "RelativeToolTip": "OnlainApiLernTeamwork\\Entity\\Students.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T17:13:54.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Nika\\source\\repos\\OnlainApiLernTeamwork\\OnlainApiLernTeamwork\\Program.cs",
+              "RelativeDocumentMoniker": "OnlainApiLernTeamwork\\Program.cs",
+              "ToolTip": "C:\\Users\\Nika\\source\\repos\\OnlainApiLernTeamwork\\OnlainApiLernTeamwork\\Program.cs",
+              "RelativeToolTip": "OnlainApiLernTeamwork\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T17:08:54.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
